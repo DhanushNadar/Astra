@@ -31,27 +31,6 @@ npm run dev        # http://localhost:3000
 
 Needs Node 20.9 or newer.
 
-## Deploy so panelists can open it
-
-### Option A: Vercel (simplest)
-
-1. Push this folder to a GitHub repository.
-2. On vercel.com choose **Add New > Project**, import the repository, keep the defaults, click **Deploy**.
-3. Share the `*.vercel.app` link.
-
-### Option B: GitHub Pages (included workflow)
-
-1. Push to a repository's `main` branch.
-2. In the repo go to **Settings > Pages** and set **Source** to **GitHub Actions**.
-3. The workflow in `.github/workflows/deploy.yml` builds and publishes the site. The link is
-   `https://<your-username>.github.io/<repo-name>/`.
-
-If the repository is named `<your-username>.github.io`, remove the `NEXT_PUBLIC_BASE_PATH` line from the workflow.
-
-### Any other host
-
-`npm run build` creates a plain static site in `out/`. Upload that folder to Netlify, S3, nginx, or anything else.
-
 ## How it maps to the hardware prototype
 
 | This app | Real prototype |
